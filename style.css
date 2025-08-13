@@ -1,0 +1,134 @@
+/* Google font for clean look */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+:root {
+    --bg-color: #f9f9f9;
+    --text-color: #222;
+    --card-color: #fff;
+    --accent-color: #4f46e5;
+    --border-color: #ddd;
+}
+
+body.dark {
+    --bg-color: #18181b;
+    --text-color: #f4f4f5;
+    --card-color: #27272a;
+    --accent-color: #8b5cf6;
+    --border-color: #3f3f46;
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.app-container {
+    background: var(--card-color);
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    transition: background 0.3s ease;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+#theme-toggle {
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+    color: var(--text-color);
+    transition: transform 0.2s ease;
+}
+
+#theme-toggle:hover {
+    transform: rotate(20deg);
+}
+
+.todo-input {
+    display: flex;
+    margin: 1rem 0;
+    gap: 0.5rem;
+}
+
+.todo-input input {
+    flex: 1;
+    padding: 0.6rem;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+    background: transparent;
+    color: var(--text-color);
+    outline: none;
+}
+
+.todo-input button {
+    padding: 0.6rem 1rem;
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.todo-input button:hover {
+    background: #4338ca;
+}
+
+#todo-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#todo-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg-color);
+    margin-bottom: 0.5rem;
+    padding: 0.6rem 0.8rem;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+    transition: background 0.3s ease;
+}
+
+#todo-list li.done span {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: var(--text-color);
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: color 0.2s ease;
+}
+
+.delete-btn:hover {
+    color: crimson;
+}
+
+.error {
+    display: none;
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Todo List</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="app-container">
+            <header>
+                <h1>My Todo List</h1>
+                <button id="theme-toggle" title="Toggle Theme">🌙</button>
+            </header>
+
+            <main>
+                <div class="todo-input">
+                    <input
+                        type="text"
+                        placeholder="Add a new task..."
+                        id="todo-text"
+                    />
+                    <button id="addBtn">Add</button>
+                </div>
+                <span class="error">Write something you shit...</span>
+
+                <ul id="todo-list">
+                    <!-- Example items -->
+                    <li>
+                        <span>Learn JavaScript</span>
+                        <button class="delete-btn">✖</button>
+                    </li>
+                    <li class="done">
+                        <span>Finish CSS styling</span>
+                        <button class="delete-btn">✖</button>
+                    </li>
+                </ul>
+            </main>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
